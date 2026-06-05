@@ -1,0 +1,201 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+min-height:100vh;
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+.container{
+width:100%;
+max-width:1200px;
+}
+
+.ana-kart{
+background:rgba(255,255,255,0.92);
+backdrop-filter:blur(10px);
+border-radius:25px;
+padding:35px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+color:#2d3436;
+margin-bottom:30px;
+font-size:2.4rem;
+}
+
+.arama-alani{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+input{
+width:320px;
+padding:15px;
+border:none;
+border-radius:12px;
+font-size:16px;
+outline:none;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:12px;
+background:#0984e3;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:translateY(-2px);
+background:#0767b1;
+}
+
+#sonuc{
+margin-top:20px;
+}
+
+.hosgeldin{
+text-align:center;
+padding:30px;
+background:#f5f7fa;
+border-radius:20px;
+}
+
+.hosgeldin h2{
+margin-bottom:15px;
+}
+
+.sonuc-karti{
+background:white;
+border-radius:20px;
+padding:25px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.sonuc-karti h2{
+margin-bottom:15px;
+}
+
+.ana-sicaklik{
+font-size:55px;
+font-weight:bold;
+color:#0984e3;
+margin:15px 0;
+}
+
+.detaylar{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.detay-item{
+background:#f1f5f9;
+padding:15px;
+border-radius:15px;
+min-width:140px;
+}
+
+#besGunlukTahmin{
+margin-top:35px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.gun-karti{
+background:white;
+border-radius:18px;
+padding:15px;
+text-align:center;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gun-karti:hover{
+transform:translateY(-5px);
+}
+
+.gun-karti h3{
+margin-bottom:10px;
+}
+
+.gun-karti .derece{
+font-size:22px;
+font-weight:bold;
+color:#0984e3;
+}
+
+#gunDetay{
+margin-top:30px;
+}
+
+.detay-panel{
+background:white;
+border-radius:20px;
+padding:25px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.detay-panel h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.saatlik-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:12px;
+}
+
+.saat-kart{
+background:#f5f7fa;
+padding:12px;
+border-radius:12px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+
+h1{
+    font-size:1.8rem;
+}
+
+input{
+    width:100%;
+}
+
+.arama-alani{
+    flex-direction:column;
+    align-items:center;
+}
+
+button{
+    width:100%;
+}
+
+
+}

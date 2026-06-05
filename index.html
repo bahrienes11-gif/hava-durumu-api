@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulut Tabanlı Hava Durumu Uygulaması</title>
+
+```
+<link rel="stylesheet" href="style.css">
+```
+
+</head>
+<body>
+
+```
+<div class="container">
+
+    <div class="ana-kart">
+
+        <h1>🌤️ Bulut Tabanlı Hava Durumu Uygulaması</h1>
+
+        <div class="arama-alani">
+
+            <input
+                type="text"
+                id="sehir"
+                placeholder="Şehir Giriniz..."
+                onkeypress="enterKontrol(event)"
+            >
+
+            <button onclick="havaDurumuGetir()">
+                Ara
+            </button>
+
+        </div>
+
+        <div id="sonuc">
+
+            <div class="hosgeldin">
+                <h2> Hoş Geldiniz</h2>
+
+                <p>
+                    Bir şehir adı giriniz...
+                </p>
+            </div>
+
+        </div>
+
+        <div id="besGunlukTahmin"></div>
+
+        <div id="gunDetay"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+</body>
+</html>
